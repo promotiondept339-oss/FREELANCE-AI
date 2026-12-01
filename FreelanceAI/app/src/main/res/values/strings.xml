@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Freelance AI</string>
+    <!-- CHANGE THIS to your Claude Project / Custom GPT link -->
+    <string name="start_url">https://claude.ai</string>
+</resources>
